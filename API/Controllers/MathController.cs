@@ -8,28 +8,32 @@ namespace ApiMathApp.Controllers
 
     public class MathController : ControllerBase
     {
-        [HttpGet("Test")]
-        public int Get(int num1, int num2)
-        {
-            return num1 + num2;
-        }
+        Class207.Math clcMathService = new Class207.Math();
+        [HttpGet("SumNumbers")]
+        public double GetSum(double num1, double num2) => clcMathService.sum(num1, num2);
 
-        [HttpPost("Test2")]
-        public int Post(int num1, int num2)
-        {
-            return num1 * num2;
-        }
+        [HttpGet("MinusNumbers")]
+        public double GetMinus(double num1, double num2) => clcMathService.minus(num1, num2);
 
-        [HttpDelete("Test3")]
-        public int Delete(int num1, int num2)
-        {
-            return num1 - num2;
-        }
+        [HttpGet("MultiNumbers")]
+        public double GetMulti(double num1, double num2) => clcMathService.multiplication(num1, num2);
 
-        [HttpPut("TesT4")]
-        public int Put(int num1, int num2)
-        {
-            return num1 / num2;
-        }
+        [HttpGet("DelNumbers")]
+        public double Getdel(double num1, double num2) => clcMathService.del(num1, num2);
+
+        [HttpGet("PersenNumbers")]
+        public double GetPers(double num1, double num2) => clcMathService.persent(num1, num2);
+
+        [HttpGet("FactorialNumbers")]
+        public double GetFact(double num1) => clcMathService.fact(num1);
+
+        [HttpPost("ArraySumlNumbers")]
+        public double PostArraySum(double[] numbers) => clcMathService.ArraySum(numbers);
+
+        [HttpPost("ArrayMaxlNumbers")]
+        public double PostArrayMax(double[] numbers) => clcMathService.ArrayMax(numbers);
+
+        [HttpPost("ArrayMinlNumbers")]
+        public double PostArrayMin(double[] numbers) => clcMathService.ArrayMin(numbers);
     }
 }
