@@ -17,19 +17,19 @@ namespace ApiMathApp.Controllers
         [HttpPost("Test2")]
         public int Post(int num1, int num2)
         {
-            return num1 + num2;
+            return num1 * num2;
         }
 
         [HttpDelete("Test3")]
         public int Delete(int num1, int num2)
         {
-            return num1 + num2;
+            return num1 - num2;
         }
 
         [HttpPut("Test4")]
         public int Put(int num1, int num2)
         {
-            return num1 + num2;
+            return num1 / num2;
         }
     }
 }
