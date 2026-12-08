@@ -26,7 +26,7 @@ namespace ApiMathApp.Controllers
             return num1 - num2;
         }
 
-        [HttpPut("Test4")]
+        [HttpPut("TesT4")]
         public int Put(int num1, int num2)
         {
             return num1 / num2;
